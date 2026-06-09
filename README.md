@@ -20,6 +20,6 @@ This project focuses on building essential programmatic thinking from the ground
 ├── 📁 ex4/ │ └── 📄 ft_plant_age.py                     # Conditional Logic
 ├── 📁 ex5/ │ └── 📄 ft_water_reminder.py                # Control Flow Branching
 ├── 📁 ex6/ │ ├── 📄 ft_count_harvest_iterative.py      # Iterative Control Blocks
-│           └── 📄 ft_count_harvest_recursive.py      # Call Stacks & Recursion
+│             └── 📄 ft_count_harvest_recursive.py      # Call Stacks & Recursion
 ├── 📁 ex7/ │ └── 📄 ft_seed_inventory.py                # Strict Type Annotations
 └── 📄 README.md
